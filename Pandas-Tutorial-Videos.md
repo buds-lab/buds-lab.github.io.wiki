@@ -1,0 +1,1 @@
+[# Section 1 - Setup of Juptyer and Azure](https://www.dropbox.com/sh/uaehz144d5lt9f2/AADTQVSBnzqLfseHNWvkuWbWa?dl=0)
