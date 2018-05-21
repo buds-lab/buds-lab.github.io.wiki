@@ -1,3 +1,5 @@
+Welcome to the video tutorial page for the BUDS lab. These videos were made for the 2017/2018 Sem 2 PF1103 Digital Construction Class at NUS. To access the videos, click on the Header for each Section where you will be taken a password-protected Dropbox folder containing the videos. Please contact clayton@nus.edu.sg if you don't have the password.
+
 # [Section 0 - Introduction to Python/Juptyer](https://www.dropbox.com/sh/uaehz144d5lt9f2/AADTQVSBnzqLfseHNWvkuWbWa?dl=0)
 
 - 01 - Introduction to Programming and Python
@@ -12,7 +14,7 @@
 
 - 11- Introduction to BDG Data Sets and Cloning
 - 12 - Introduction to Pandas Data Analytics Library
-- 13 - Loading a csv file using Pandas
+- 13 - Loading a `csv` file using Pandas
 - 14 - Simple Line Chart Visualization and Resampling the Frequency
 - 15 - Truncate Function and Explanation of Tutorial Tasks
 
