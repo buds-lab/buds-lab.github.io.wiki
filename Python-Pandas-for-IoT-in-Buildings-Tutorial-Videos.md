@@ -1,4 +1,10 @@
-Welcome to the video tutorial page for the BUDS lab. These videos were made for the 2017/2018 Sem 2 PF1103 Digital Construction Class at NUS. To access the videos, click on the Header for each Section where you will be taken a password-protected Dropbox folder containing the videos. Please contact clayton@nus.edu.sg if you don't have the password.
+Welcome to the video tutorial page for the BUDS lab. These videos were made for the 2017/2018 Sem 2 PF1103 Digital Construction Class at NUS. To access the videos, click on the Header for each Section where you will be taken a password-protected Dropbox folder containing the videos. 
+
+Please contact clayton@nus.edu.sg if you don't have the password.
+
+The Azure library that you will clone as a starting point is here: https://notebooks.azure.com/budslab/libraries/pf1103-tutorial-data
+
+The Azure library that is the result of the work in these videos is here: https://notebooks.azure.com/budslab/libraries/pf1103-tutorial-data-1
 
 # [Section 0 - Introduction to Python/Juptyer](https://www.dropbox.com/sh/uaehz144d5lt9f2/AADTQVSBnzqLfseHNWvkuWbWa?dl=0)
 
