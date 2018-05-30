@@ -16,7 +16,7 @@ The Azure library that is the result of the work in these videos is here: https:
 - 06 - Debugging
 - 07 - Set of Detailed Python Notebooks to Review
 
-# [Section 1 - Introduction to Building Data Genome and Azure](https://www.dropbox.com/sh/uaehz144d5lt9f2/AADTQVSBnzqLfseHNWvkuWbWa?dl=0)
+# [Section 1 - Introduction to Building Data Genome and Azure](https://www.dropbox.com/sh/p0p3sw6bxvqyj20/AABKwY5QKyIKAAEEaGdy2VBNa?dl=0)
 
 - 11- Introduction to BDG Data Sets and Cloning
 - 12 - Introduction to Pandas Data Analytics Library
