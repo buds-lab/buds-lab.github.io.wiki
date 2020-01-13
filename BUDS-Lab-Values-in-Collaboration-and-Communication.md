@@ -14,11 +14,12 @@ This guide can help existing and new members understand the academic and profess
 
 # Be Professional
 - Don't assume that everyone shares your idea of what is appropriate to discuss or share in a professional setting
-- Don't make comments, references or share content that is unprofessional. Would you feel uncomfortable if your Grandmother or maybe the Dean of the School was in the room? If so, then wait to share with others in a non-professional setting.
+- Don't make comments, references or share content that is unprofessional. Would you feel uncomfortable if your Grandmother or maybe the Dean of the School was in the room? If so, then wait to share with others in a non-professional setting in which they have the choice to participate.
 
 # Be Considerate
-- 
-If you're not able to make it to a meeting on time, 
+- Be on time!
+- If you're not able to make it to a meeting on time, give the group a heads up at least 10 minutes beforehand
+- Do your best to respond to meeting invites so that everyone knows whether you are attending
 
 
 
