@@ -1,11 +1,24 @@
 This guide can help existing and new members understand the academic and professional culture that Dr. Miller would like to cultivate. One of the most enriching parts of our group is its diversity in culture, age, background, race, gender, orientation, and appearance. This situation means that we can't take for granted that everyone is on the same page about professional values. This growing guide is designed to set a foundation for the group. 
 
+# Be Kind
+- Inspired by the [GNU Kind Communications Guideslines](https://www.gnu.org/philosophy/kind-communication.en.html)
+- Please think about how to always treat other group members with respect, especially when you disagree with them. 
+- When you give critical feedback, go out of your way to show that you are criticizing a statement, not a person.
+- Please avoid statements about the presumed typical desires, capabilities or actions of some demographic group.
+- Please be especially kind to others when saying they made a mistake.
 
+# Be Honest
+- Always admit when you have made a mistake and take full responsibility for the impact of your actions
+- Be as transparent as you possibly can be in your communication
+- Don't sugar-coat your feedback. Constructive feedback is valuable. 
 
+# Be Professional
+- Don't assume that everyone shares your idea of what is appropriate to discuss or share in a professional setting
+- Don't make comments, references or share content that is unprofessional. Would you feel uncomfortable if your Grandmother or maybe the Dean of the School was in the room? If so, then wait to share with others in a non-professional setting.
 
-Imagine if a Dean was in the room. Would they understand? How can we balance the different knowledge levels while still learning from each other? Would you share this material with a Dean? 
-Anything on BUDS Slack/Whatsapp/Email/Drive can be accessed by anyone in the lab. Would you stand by what you say in 10 years? 50 years? How might a new member of the channel find what you’re saying if they came across it? 
-We should ask ourselves: is the humour fun for everyone? Does everyone feel heard or listened to? How can we make sure everyone is engaged and can express discontent or disagreement. 
+# Be Considerate
+- 
+If you're not able to make it to a meeting on time, 
 
 
 
