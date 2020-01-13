@@ -1,4 +1,6 @@
-This guide can help existing and new members understand the academic and professional culture that Dr. Miller would like to cultivate. One of the most enriching parts of our group is its diversity in culture, age, background, race, gender, orientation, and appearance. This situation means that we can't take for granted that everyone is on the same page about professional values. This growing guide is designed to set a foundation for the group. 
+This guide can help existing and new members understand the academic and professional culture in our group. One of the most enriching parts of our group is its diversity in culture, age, background, race, gender, orientation, and appearance. This situation means that we can't take for granted that everyone is on the same page about professional values. 
+
+This guide is designed to set a foundation for the group. It is a wiki so it can be updated based on our discussions. 
 
 # Be Kind
 - Inspired by the [GNU Kind Communications Guideslines](https://www.gnu.org/philosophy/kind-communication.en.html)
