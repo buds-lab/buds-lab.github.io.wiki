@@ -11,7 +11,7 @@ This guide is designed to set a foundation for the group. It is a wiki so it can
 
 # Be Honest
 - Always admit when you have made a mistake and take full responsibility for the impact of your actions
-- Be as transparent as you possibly can be in your communication
+- Be as transparent as possible
 - Don't sugar-coat your feedback. Constructive feedback is valuable. 
 
 # Be Professional
