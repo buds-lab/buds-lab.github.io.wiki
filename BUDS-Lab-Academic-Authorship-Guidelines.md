@@ -6,10 +6,11 @@ Based on SinBerBEST and UCB CBE Guidelines:
       * contribution to conception and design
       * acquisition, analysis, and interpretation of data
       * drafting the article or revising it critically for important intellectual content. Honorary and ghost authorship are not allowed.
-* Order of authorship should consider the relative contributions of authors to the intellectually most critical aspects of the work. Contributions that give in decreasing importance should be: 
-   * the conception of the work being represented by the article, design of the work, analysis, and interpretation of data or other evidence presented in the article
-   * followed by drafting the article or revising it for critically important content
-   * and approving the final version of the article. The first author should have made major contributions in 1 and 2. 
+* Order of authorship should consider the relative contributions of authors to the intellectually most critical aspects of the work.
+   * Contributions that give in decreasing importance should be: 
+       * the conception of the work being represented by the article, design of the work, analysis, and interpretation of data or other evidence presented in the article
+       * followed by drafting the article or revising it for critically important content
+       * and approving the final version of the article. The first author should have made major contributions in 1 and 2. 
    * The following sequence of authors should represent progressively lesser contributions. Typically, the last author will be the most senior member of the team (the one who is the project lead, theme lead or who secured funding for the project). Yet, it will be decided by the first author and the rest of the other contributors. 
 * Other individuals who have participated in the generation of the research paper but who do not meet the criteria for authorship should be listed in the acknowledgment section with a brief indication of the nature of their contribution.
 Corresponding author (guidelines simplified from Nature). 
