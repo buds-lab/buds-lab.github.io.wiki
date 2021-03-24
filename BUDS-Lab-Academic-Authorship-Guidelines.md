@@ -1,4 +1,4 @@
-Based on SinBerBEST and UCB CBE Guidelines:
+BUDS Lab Academic Authorship Guidelines based on SinBerBEST and UC Berkeley Center for the Built Environment:
  
 * These guidelines are based on the authorship guidelines from Nature and Science as well as conventional publication practices in the STEM fields.
   * The leading author should propose the authors’ list. All authors should agree to the list. To determine whom to include, Vancouver protocol (aka ICMJE) for authorship (same protocol is used in Science) shall be followed. A summary: Authorship credit should be based only on contributions to one or more of the following: 
