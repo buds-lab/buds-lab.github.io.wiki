@@ -4,7 +4,10 @@ Based on SinBerBEST and UCB CBE Guidelines:
   * The leading author should propose the authors’ list. All authors should agree to the list. To determine whom to include, Vancouver protocol (aka ICMJE) for authorship (same protocol is used in Science) shall be followed. 
 
   * A summary: Authorship credit should be based only on contributions to one or more of the following: 
-      * 1) formulation of theory and prediction; 2) contribution to conception and design; 3) Acquisition, analysis, and interpretation of data; 4) drafting the article or revising it critically for important intellectual content. Honorary and ghost authorship are not allowed.
+      * formulation of theory and prediction
+      * contribution to conception and design
+      * acquisition, analysis, and interpretation of data
+      * drafting the article or revising it critically for important intellectual content. Honorary and ghost authorship are not allowed.
 - Order of authorship should consider the relative contributions of authors to the intellectually most critical aspects of the work. Contributions that give in decreasing importance should be: 1) the conception of the work being represented by the article, design of the work, analysis, and interpretation of data or other evidence presented in the article; followed by 2) drafting the article or revising it for critically important content; and 3) approving the final version of the article. The first author should have made major contributions in 1 and 2. The following sequence of authors should represent progressively lesser contributions. Typically, the last author will be the most senior member of the team (the one who is the project lead, theme lead or who secured funding for the project). Yet, it will be decided by the first author and the rest of the other contributors. 
 - Other individuals who have participated in the generation of the research paper but who do not meet the criteria for authorship should be listed in the acknowledgment section with a brief indication of the nature of their contribution.
 Corresponding author (guidelines simplified from Nature). 
