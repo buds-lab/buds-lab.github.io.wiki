@@ -16,7 +16,7 @@ This guide is designed to set a foundation for the group. It is a wiki so it can
 
 # Be Professional
 - Don't assume that everyone shares your idea of what is appropriate to discuss or share in a professional setting
-- Don't make comments, references or share content that is unprofessional. Would you feel uncomfortable if your Grandmother or maybe the Dean of the School was in the room? If so, then wait to share with others in a non-professional setting in which they have the choice to participate.
+- Don't make comments, references or share content that is unprofessional. Would you feel uncomfortable if your Grandmother or the Dean of the School was in the room? If so, then wait to share with others in a non-professional setting in which they have the choice to participate.
 
 # Be Considerate
 - Be on time!
