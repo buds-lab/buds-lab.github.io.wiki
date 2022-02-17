@@ -4,3 +4,10 @@ Our Group Values, Standards, and Mission:
 - [BUDS Lab Academic Authorship Guidelines](https://github.com/buds-lab/buds-lab.github.io/wiki/BUDS-Lab-Academic-Authorship-Guidelines)
 - [NUS Code of Conduct](http://nus.edu.sg/osa/resources/code-of-student-conduct)
 - [NUS Safety Guildelines](http://www.nus.edu.sg/osa/resources/safer-campus/home)
+
+Websites/tools we use a lot:
+- [BUDS Lab Slack workgroup](https://budslab.slack.com) -- where almost all group communication/coordination occurs 
+- [Stackoverflow for BUDS/UAL/IDEAS](https://stackoverflow.com/c/budslab/questions) -- our knowledge base of Q and A for admin, research, etc.
+- [Kaggle](https://www.kaggle.com) -- what we use as a teaching platform for our student to learn Python/Pandas
+- [edX Edge](https://edge.edx.org) -- what we use for flipped classroom video hosting
+
