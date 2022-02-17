@@ -15,7 +15,8 @@ BUDS Lab Academic Authorship Guidelines based on SinBerBEST and UC Berkeley Cent
    * Typically, the last author will be the most senior member of the team (the one who is the project lead, theme lead or who secured funding for the project). Yet, it will be decided by the first author and the rest of the other contributors. 
    * _Within the BUDS Lab the default case of author order is that the lead researcher and primary writer should be first author and Dr. Miller should be last and corresponding author - there are multiple cases where this default is modified based on the source of funding, collaboration with external parties, and ownership of the original idea. This discussion should occur early in the paper-writing process._
    * Other individuals who have participated in the generation of the research paper but who do not meet the criteria for authorship should be listed in the acknowledgment section with a brief indication of the nature of their contribution.
-Corresponding author (guidelines simplified from Nature). 
+
+Lead and/or corresponding author (guidelines simplified from Nature):
 * The lead and/or corresponding author is responsible for communicating with the journal and with managing communication between coauthors. He or she is responsible for the contributions to the manuscript from that team. 
     * This responsibility includes, but is not limited to: 
         * ensuring that original data upon which the submission is based is preserved and retrievable for reanalysis
