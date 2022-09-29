@@ -9,6 +9,7 @@ Our Group Values, Standards, and Mission:
 Websites/tools we use a lot:
 - [BUDS Lab Slack workgroup](https://budslab.slack.com) -- where almost all group communication/coordination occurs 
 - [Stackoverflow for BUDS/UAL/IDEAS](https://stackoverflow.com/c/budslab/questions) -- our knowledge base of Q and A for admin, research, etc.
+- [Github](https://github.com/)
 - [Kaggle](https://www.kaggle.com) -- what we use as a teaching platform for our student to learn Python/Pandas
 - [edX Edge](https://edge.edx.org) -- what we use for flipped classroom video hosting
 
