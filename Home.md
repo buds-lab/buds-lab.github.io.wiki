@@ -2,7 +2,7 @@ Our Group Values, Standards, and Mission:
 
 - [BUDS Lab Values in Collaboration and Communication](https://github.com/buds-lab/buds-lab.github.io/wiki/BUDS-Lab-Values-in-Collaboration-and-Communication)
 - [BUDS Lab Academic Authorship Guidelines](https://github.com/buds-lab/buds-lab.github.io/wiki/BUDS-Lab-Academic-Authorship-Guidelines)
-- [NUS Code of Conduct for Students](http://nus.edu.sg/osa/resources/code-of-student-conduct)
+- [NUS Code of Conduct for Students](https://studentconduct.nus.edu.sg/wp-content/uploads/NUS-Code-of-Student-Conduct.pdf)
 - [NUS Code of Conduct for Staff](https://www.nus.edu.sg/docs/default-source/corporate-files/about/code-of-conduct-nus-staff.pdf)
 - [NUS Safety Guildelines](http://www.nus.edu.sg/osa/resources/safer-campus/home)
 
